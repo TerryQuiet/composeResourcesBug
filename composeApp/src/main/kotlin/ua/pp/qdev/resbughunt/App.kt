@@ -14,9 +14,8 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import org.jetbrains.compose.resources.painterResource
-
-import resbughunt.composeapp.generated.resources.Res
-import resbughunt.composeapp.generated.resources.compose_multiplatform
+import resbughunt.composemodule.generated.resources.Res
+import resbughunt.composemodule.generated.resources.compose_multiplatform
 
 @Composable
 fun App() {
